@@ -5,4 +5,4 @@
 /rebuild_experiments.py text eol=crlf
 
 # Evidence manifests hash exact bytes, including CSV/JSON line endings.
-/draft_materials/** -text
+/draft_materials/** -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
