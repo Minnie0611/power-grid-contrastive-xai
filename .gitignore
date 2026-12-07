@@ -32,3 +32,6 @@ kaggle.json
 
 # Smoke-test artifacts (tiny dataset, numbers are meaningless)
 outputs_smoke/
+
+# Local contrastive XAI pilot outputs
+outputs_contrastive/

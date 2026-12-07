@@ -1,0 +1,25 @@
+{
+  "computational_evidence_ready": true,
+  "complete_course_submission": false,
+  "source_manifest_sha256": "98526bdeac640b765096de77a1ef5d90836a9a89b980cd8455a8e355c451c7d6",
+  "manifest_files_verified": 31,
+  "sample_rows": 750,
+  "main_pair_events": 238,
+  "control_pair_events": 238,
+  "all_nonpositive_h1_records_verified": 3,
+  "failure_counts": {
+    "IG": 2,
+    "Occlusion": 1
+  },
+  "diagnostic_categories": 5,
+  "distinct_example_events": 3,
+  "source_cards": 3,
+  "linked_assets_verified": 16,
+  "manual_components": [
+    "student-authored report analysis/prose",
+    "stakeholder evidence-to-decision reasoning",
+    "failed-case interpretation",
+    "truthful AI-use reflection and policy confirmation"
+  ],
+  "note": "This checks evidence availability and provenance, not grades, empirical usefulness, or authorship compliance."
+}

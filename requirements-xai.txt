@@ -1,0 +1,6 @@
+# Contrastive course-project extension only; upstream SHAP/calibration not needed.
+numpy>=1.25.2
+torch>=2.0
+scikit-learn>=1.3
+scipy>=1.11
+matplotlib>=3.7

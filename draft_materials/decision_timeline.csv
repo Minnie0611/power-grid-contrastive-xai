@@ -1,0 +1,8 @@
+﻿artifact,recorded_timestamp,sha256,post_hoc,reconstructed_now
+pilot/decision_log.json,2026-11-09T03:52:26.303464+00:00,ecf490890717f3e4faf057d4ecfc878e4ae9d38ce7811dd818ca2a760ef02f5a,False,False
+pilot_v2/decision_log.json,2026-11-09T03:53:24.688002+00:00,4874627c7c899b7374e1ffcb030ad5f5f30a5c304a4913f4d07191a4b374e86c,False,False
+h1_single_sample/decision_log.json,2026-11-09T04:04:22.662083+00:00,05da980d6e6e2fe85c7b73f9e99827b1020f2e22592bff76438ef8fc502bdc18,False,False
+h1_test10pct/decision_log.json,2026-11-09T04:18:00.650422+00:00,65d483e7660dfac8ec3d2eeaef9820e2d98454e2fad724b8f6708b30c2104042,False,False
+full_comparison/protocol_initial_preflight.json,2026-11-22T21:56:16.929861+00:00,a75cb2ebd0760fcadcaa4a663a23a9b29116b03c7a132edf1557f354a47e1077,False,False
+full_comparison/protocol.json,2026-11-22T21:56:16.929861+00:00,56de6a3deb2881e90ca69805f05019943135abcb6358f56ef80199ae2242674e,False,False
+full_comparison/physics_voltage_probe_protocol.json,not recorded in source,aea5ddbf5a701c4a91952be2515abe7f9ca8c9c00df6bbeafa555aaf461a7d4d,True,False

@@ -1,0 +1,6 @@
+﻿kind,event_id,method,selection,selected_metric,post_hoc,truth,p,q,reference_id,original_F,group,baseline_image,baseline_reference_id,changed_reference_id,repeat
+h1_nonpositive,18044,IG,minimum Top-minus-Random at budget4 over all main-pair method/event records; ties by event ID then method,-1.4671135783195495,True,5,5,3,24924,4.994053840637207,correct,examples/h1_nonpositive_baseline.png,24924,,
+method_disagreement,18044,,minimum mean pairwise positive-Top4 Jaccard among correct main-pair events; tie by event ID,0.19999999999999998,True,5,5,3,24924,4.994053840637207,correct,examples/method_disagreement_baseline.png,24924,,
+reference_change,7332,,minimum mean three-method Top4 Jaccard for an alternative reference in the fixed main-pair reference subset; ties by event ID/reference ID,0.047619047619047616,True,5,3,5,40754,0.352954626083374,confused,examples/reference_change_baseline.png,40754,25843,
+unchanged_prediction_low_noise,13864,,minimum mean three-method Top4 Jaccard among unchanged-prediction low-noise realizations; ties by event ID/noise repeat,0.3333333333333333,True,3,3,5,6585,4.7495622634887695,correct,examples/unchanged_prediction_low_noise_baseline.png,6585,6585,2
+confused_prediction,7332,,smallest event ID among all main-pair confusion cases,,True,5,3,5,40754,0.352954626083374,confused,examples/confused_prediction_baseline.png,40754,,

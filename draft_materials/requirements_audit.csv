@@ -1,0 +1,12 @@
+﻿component,status,evidence
+Three methods,verified_computational_evidence,frozen protocol; full clean/noise results; verification.json
+Faithfulness test,verified_computational_evidence_exploratory,"all cohorts, paired controls, logged chronology; prior pilot was viewed"
+Noise robustness,verified_computational_evidence,2142 main-pair realizations; 6750 full-cohort predictions
+Domain grounding,verified_computational_evidence,recorded expectations; per-event generator support; controlled shift/strength tests
+Where methods disagree,case_material_available_human_reasoning_required,selected_cases.csv; examples; top_units.csv
+Failed or abandoned explanations,case_material_available_human_discussion_required,all_h1_nonpositive_cases.csv; full-budget case curves
+Stakeholder evidence,source_excerpts_available_human_mapping_required,practitioner_source_cards.csv; verify whole source pages
+Improved decision usefulness,not_empirically_measured,no user study or decision-benefit validation; state the limitation
+Report prose / analysis,human_authorship_required,course AI-use rule; student_writing_tasks.csv
+AI-use reflection,human_completion_and_policy_confirmation_required,truthful disclosure of actual assistance
+Reproduction entry point,provided,python run_xai.py --all / --draft-only / --verify-only

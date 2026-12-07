@@ -1,0 +1,8 @@
+# Keep frozen experiment source hashes reproducible across operating systems.
+*.py text eol=lf
+# The released generator was originally checked out with CRLF; its byte hash
+# is recorded in dataset caches and frozen study protocols.
+/rebuild_experiments.py text eol=crlf
+
+# Evidence manifests hash exact bytes, including CSV/JSON line endings.
+/draft_materials/** -text

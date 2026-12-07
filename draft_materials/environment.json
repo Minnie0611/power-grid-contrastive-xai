@@ -1,0 +1,15 @@
+{
+  "python": "3.11.7 | packaged by Anaconda, Inc. | (main, Dec 15 2023, 18:05:47) [MSC v.1916 64 bit (AMD64)]",
+  "numpy": "1.26.4",
+  "torch": "2.5.0+cpu",
+  "scipy": "1.16.2",
+  "sklearn": "1.3.2",
+  "matplotlib": "3.7.2",
+  "platform": "Windows",
+  "architecture": "AMD64",
+  "logical_cpus": 32,
+  "study_torch_threads": 4,
+  "cuda_available": false,
+  "mkldnn_enabled": true,
+  "timings": "parallel local execution; descriptive, not an isolated hardware benchmark"
+}

@@ -1,0 +1,71 @@
+{
+  "recorded_before_new_formal_attributions": true,
+  "scope": "generator-grounded synthetic consistency; no claim of utility validation",
+  "sources": [
+    {
+      "title": "ABB REC615/RER615 Technical Manual, frequency load shedding",
+      "url": "https://techdoc.relays.protection-control.abb/r/REC615-and-RER615-Technical-Manual/2.0/en-US/Application?contentId=dBaWLPYCbMA~0uwh6ouqBg",
+      "implication": "Generation/load imbalance changes frequency. Does not establish frequency-only real disturbances."
+    },
+    {
+      "title": "SEL: Power-Swing Detection Logic for Systems With Low Inertia",
+      "url": "https://cms-cdn.selinc.com/assets/Literature/Publications/Technical%20Papers/7142_PowerSwing_BK_20230914_Web.pdf?v=20250128-012342",
+      "implication": "Power swings involve evolving voltage/angle and slip-frequency relationships. Does not validate this additive waveform generator."
+    },
+    {
+      "title": "Upstream generator",
+      "path": "rebuild_experiments.py",
+      "sha256": "e67a3b92dd0e284d1d0aa2669ea5c2e6685d46526a7496761879f2d8b14e4d41"
+    }
+  ],
+  "expectations": {
+    "Transient": {
+      "channels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "time": "ramp clip(linspace(-.5,1.5)), active from sample 125; fs_idx unused",
+      "expected": "all channels can contribute; no equal-contribution requirement"
+    },
+    "Under-Freq": {
+      "channels": [
+        3
+      ],
+      "time": "only actual fs_idx..fs_idx+dur frequency ramp",
+      "expected": "frequency perturbation support; voltage absence can legitimately distinguish foil Transient"
+    },
+    "SLG Fault": {
+      "channels": [
+        0,
+        3
+      ],
+      "time": "actual fault window",
+      "expected": "Va sag and small frequency drop"
+    },
+    "3-Phase Fault": {
+      "channels": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "time": "actual fault window",
+      "expected": "balanced voltage sag and frequency drop"
+    }
+  },
+  "tests": [
+    "absolute-attribution and positive-attribution mass in generator-active units, normalized for mask size",
+    "channel contribution shares and pre-event mass by true class, correct/confused separate",
+    "controlled onset shift: compare attribution centroid shift to known effect-energy centroid shift",
+    "controlled amplitude: model score and attribution changes; do not assume monotonic score"
+  ],
+  "caveats": [
+    "contrastive evidence can include absence of foil features",
+    "coarse 50-sample support masks are descriptive, not unique correct attribution targets",
+    "normalization couples all time samples",
+    "transient amplitude is an additive low-frequency term, not a solved transient-stability system",
+    "Under-Freq comment says load loss, but real load loss normally raises frequency; use generation deficit/load increase interpretation"
+  ]
+}

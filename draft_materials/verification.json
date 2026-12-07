@@ -1,0 +1,87 @@
+{
+  "passed": true,
+  "coverage": {
+    "clean_events": 476,
+    "noise_realizations": 2142,
+    "performance_realizations": 6750,
+    "reference_events": 63,
+    "simulator_families": 48,
+    "all_three_methods": true,
+    "shared_fixed_targets": true,
+    "positive_rankings": true
+  },
+  "training_only_references": true,
+  "heldout_unique_sample": true,
+  "shared_random_controls": true,
+  "physics_metadata_channel_checks": true,
+  "actual_data_recomputation": [
+    {
+      "kind": "clean",
+      "event_id": 10002,
+      "max_abs_error": {
+        "IG": 0.0,
+        "LIME": 0.0,
+        "Occlusion": 0.0
+      }
+    },
+    {
+      "kind": "clean",
+      "event_id": 11777,
+      "max_abs_error": {
+        "IG": 0.0,
+        "LIME": 0.0,
+        "Occlusion": 0.0
+      }
+    },
+    {
+      "kind": "clean",
+      "event_id": 10665,
+      "max_abs_error": {
+        "IG": 0.0,
+        "LIME": 0.0,
+        "Occlusion": 0.0
+      }
+    },
+    {
+      "kind": "clean",
+      "event_id": 10009,
+      "max_abs_error": {
+        "IG": 0.0,
+        "LIME": 0.0,
+        "Occlusion": 0.0
+      }
+    },
+    {
+      "kind": "noise",
+      "level": "low",
+      "event_id": 16527,
+      "max_abs_error": {
+        "IG": 0.0,
+        "LIME": 0.0,
+        "Occlusion": 0.0
+      }
+    },
+    {
+      "kind": "noise",
+      "level": "medium",
+      "event_id": 16527,
+      "max_abs_error": {
+        "IG": 0.0,
+        "LIME": 0.0,
+        "Occlusion": 0.0
+      }
+    },
+    {
+      "kind": "noise",
+      "level": "high",
+      "event_id": 16527,
+      "max_abs_error": {
+        "IG": 0.0,
+        "LIME": 0.0,
+        "Occlusion": 0.0
+      }
+    }
+  ],
+  "report_sha256": "9124936486ffa9af07613cd99958e5c1576e61724d31cd5bdef40fb8a8cd55eb",
+  "summary_sha256": "3bc55d9851b2c98cdba594aff5296767beb37056eb50e342be131b92b46eb10e"
+}

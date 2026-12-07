@@ -1,0 +1,10 @@
+﻿section,student_question,student_response
+Data / Model / Stakeholder / Decision,State each element and the actual review decision. Which decisions does the model not support?,
+Stakeholder evidence,Check the cited practitioner pages and explain the evidence-to-requirement mapping in your own words. No fabricated interviews.,
+Multiple methods,"Use one exported disagreement case: where do the methods disagree, and what mechanisms could explain that?",
+Failed or abandoned explanations,"Read the full curves of the exported non-positive case. Which test failed? If no method was actually abandoned, do not invent one.",
+Faithfulness / chronology,"Separate the proposal hypothesis, initial IG pilot, comparative protocol and post-hoc probe; do not backdate a preregistration.",
+Usefulness,"What can practitioner evidence support, and what decision benefit has not been measured?",
+Physical consistency,"Distinguish generator support overlap, model faithfulness and real-world physics. Explain limitations with evidence.",
+AI-use reflection,"Describe the actual AI involvement in implementation, debugging, exports and prior interpretations. Confirm the allowed scope with the instructor; do not describe all assistance as merely debugging.",
+Report authorship,"Write your own analysis and report prose. The existing machine-generated HTML is an experiment record, not student-authored submission text.",

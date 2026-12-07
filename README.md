@@ -197,6 +197,85 @@ waveform.
 
 MIT. See [LICENSE](LICENSE).
 
+## Local course-project extension: contrastive XAI
+
+The local extension implements the course proposal's comparison of LIME,
+Integrated Gradients and reference-segment Occlusion. It freezes the revision's
+seed-42 CNN and explains the **pre-softmax P-minus-Q logit gap**, on a shared
+four-channel by ten-window grid. The main pair is Transient versus Under-Freq;
+SLG versus three-phase is the control. These are local course-project analyses,
+separate from the upstream paper's SHAP results.
+
+Install `requirements-xai.txt` in a Python environment. No retraining, SHAP,
+LightGBM, XGBoost or pandapower is needed for the extension.
+
+```powershell
+python -m unittest test_xai_study test_draft_tools -v
+# Reuse and verify completed results, then export draft evidence:
+python run_xai.py --draft-only
+# Or prepare deterministic inputs and resume/reproduce the full study:
+python run_xai.py --all
+# Verify completed experimental results without exporting figures:
+python run_xai.py --verify-only
+```
+
+`prepare_xai_inputs.py` removes the dependency on rerunning legacy IG pilots.
+It checks existing input/sample hashes and reconstructs missing deterministic
+inputs if requested by `--all`. A reconstructed sample manifest is dated when
+created and explicitly labeled a reconstruction, never a historical
+preregistration. Existing selections are validated and never silently replaced.
+
+The draft evidence entry point is `draft_materials/index.html`. It includes:
+
+- a requirements audit and human writing questions;
+- original-waveform/reference overlays and signed maps for diagnostic cases;
+- actual H1 non-positive cases and their complete replacement curves;
+- method-disagreement, unchanged-prediction noise and reference-change cases;
+- a 750-row sample inclusion/exclusion table and recorded decision timeline;
+- practitioner-source excerpts with page locators and blank interpretation fields;
+- numerical tables, provenance records and a SHA-256 manifest.
+
+`validate_draft_materials.py` verifies file hashes, linked assets, all 750 sample
+rows and the complete non-positive-H1 case export. It writes
+`draft_materials/readiness_check.json`, which separates computational readiness
+from the uncompleted human-authored course components. The validator's own
+output is excluded from the content manifest to avoid circular hashes.
+Re-exporting preserves the `student_response` and `student_interpretation`
+columns; other exported numerical/provenance fields are regenerated from the
+verified experiment. Practitioner cards use the supplied local SEL case-report
+PDF in the parent Project folder; missing external evidence is flagged rather
+than replaced with fabricated interviews or source text.
+
+The gallery is explicitly selected **after** the experiments for diagnosis,
+not as a representative sample. Several diagnostic categories may refer to the
+same event. It does not alter the complete-cohort statistics. `draft_materials/`
+is intentionally not ignored by Git so this compact evidence bundle can be
+reviewed with the code; the large raw/full-run outputs remain ignored.
+
+The course prohibits AI-written analysis/report prose. These exports are raw
+evidence and mechanical organization, not a student report draft. Students must
+write their own interpretations, stakeholder-to-decision reasoning, failure-case
+discussion and AI-use reflection. No interviews or decision-benefit claims are
+generated. The actual extent of prior AI implementation and interpretation help
+must be disclosed and checked against the instructor's policy.
+
+The output is `outputs_contrastive/full_comparison/report.html` with figures,
+CSV summaries, full event records and a completion audit. `protocol.json` freezes
+sample IDs, method settings and source/checkpoint hashes;
+`physics_expectations.json` records generator and domain-source expectations.
+The report includes paired event-bootstrap intervals, low/medium/high noise
+with three seeds, correct/confused cases, LIME fit and seed diagnostics, IG
+integration/reference sensitivity, generator onset/strength interventions, and
+empirical splice/plausibility checks. The optional `xai_noise_partition.py`
+computes independent event partitions using the same fixed settings and seeds.
+
+The initial IG pilot was already inspected before this follow-up, so these are
+exploratory findings. The voltage-component probe is explicitly post-hoc.
+Generator-support overlap is not a physical causal accuracy score; a contrastive
+explanation may use the absence of the foil's signal. Normalization couples
+time samples, replacements can be out of distribution, and findings on this
+synthetic benchmark are not evidence of utility deployment readiness.
+
 ## Citation
 
 ```bibtex

@@ -1,0 +1,23 @@
+<!doctype html><meta charset="utf-8"><title>Draft evidence index</title>
+<style>body{max-width:1000px;margin:30px auto;font:16px/1.6 system-ui}img{max-width:100%}table{border-collapse:collapse}td,th{border:1px solid #ccc;padding:7px}</style>
+<h1>Draft evidence index / 初稿素材索引</h1>
+<p>Numerical exports and post-hoc diagnostic cases. Not a report draft or student analysis. Case selection rules are recorded; gallery cases are not a representative sample.</p>
+<ul><li><a href="requirements_audit.csv">requirements_audit.csv</a></li><li><a href="student_writing_tasks.csv">student_writing_tasks.csv</a></li><li><a href="practitioner_source_cards.csv">practitioner_source_cards.csv</a></li><li><a href="sample_flow.csv">sample_flow.csv</a></li><li><a href="selected_cases.csv">selected_cases.csv</a></li><li><a href="all_h1_nonpositive_cases.csv">all_h1_nonpositive_cases.csv</a></li><li><a href="decision_timeline.csv">decision_timeline.csv</a></li><li><a href="comparison_for_slides.csv">comparison_for_slides.csv</a></li></ul>
+<h2>h1_nonpositive | event 18044</h2>
+<p>Selection: minimum Top-minus-Random at budget4 over all main-pair method/event records; ties by event ID then method</p>
+<img src="examples/h1_nonpositive_baseline.png" alt="examples/h1_nonpositive_baseline.png">
+<img src="examples/h1_nonpositive_curves.png" alt="examples/h1_nonpositive_curves.png">
+<h2>method_disagreement | event 18044</h2>
+<p>Selection: minimum mean pairwise positive-Top4 Jaccard among correct main-pair events; tie by event ID</p>
+<img src="examples/method_disagreement_baseline.png" alt="examples/method_disagreement_baseline.png">
+<h2>reference_change | event 7332</h2>
+<p>Selection: minimum mean three-method Top4 Jaccard for an alternative reference in the fixed main-pair reference subset; ties by event ID/reference ID</p>
+<img src="examples/reference_change_baseline.png" alt="examples/reference_change_baseline.png">
+<img src="examples/reference_change_changed.png" alt="examples/reference_change_changed.png">
+<h2>unchanged_prediction_low_noise | event 13864</h2>
+<p>Selection: minimum mean three-method Top4 Jaccard among unchanged-prediction low-noise realizations; ties by event ID/noise repeat</p>
+<img src="examples/unchanged_prediction_low_noise_baseline.png" alt="examples/unchanged_prediction_low_noise_baseline.png">
+<img src="examples/unchanged_prediction_low_noise_changed.png" alt="examples/unchanged_prediction_low_noise_changed.png">
+<h2>confused_prediction | event 7332</h2>
+<p>Selection: smallest event ID among all main-pair confusion cases</p>
+<img src="examples/confused_prediction_baseline.png" alt="examples/confused_prediction_baseline.png">
